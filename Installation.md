@@ -1,5 +1,10 @@
 Welcome to the Dungeon-Playground wiki!
 
+Requirements:
+
+* PHP 7.1
+* mySQL any newer Version
+
 Installation:
 
 * Download the content of the dungeon.zip to your computer and extract it.
